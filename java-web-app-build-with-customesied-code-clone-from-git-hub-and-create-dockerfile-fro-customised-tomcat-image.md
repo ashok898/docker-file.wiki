@@ -11,7 +11,9 @@ So we have to test those code and and need to extension of that code
 git clone https://github.com/ashok898/one.git
 
 195  git clone https://github.com/ashok898/one.git
+
  97  cd one
+
  200  git checkout master
   201  git branch
   206  sudo apt update
@@ -41,17 +43,20 @@ root@ubuntu-vm:~/dockerfilescripts/one# mvn clean package
 [INFO]   from pom.xml
 [INFO] ------------------------------
 
+<img width="902" height="222" alt="image" src="https://github.com/user-attachments/assets/a08117aa-7508-4296-a5f1-45f6ad3cdad7" />
 
   
 
 246  ll
 
+<img width="1110" height="244" alt="image" src="https://github.com/user-attachments/assets/28ddb2ee-ffc7-4864-82ff-0b27c9689626" />
 
 
 Once we run mvn clean package it will create one target folder inside the target folder one .war will crate
 
   247  ll target/
 
+<img width="703" height="143" alt="image" src="https://github.com/user-attachments/assets/fc545b32-951a-4d33-a8f1-fe684012b792" />
 
 
 
@@ -64,16 +69,19 @@ And exposse the containerport
 And copy the tomcat-user.xml file from host to container which s tomcat server default path to store the username and password -->/usr/local/tomcat/conf/
 And copy the .war file from host where I build the web app ( mvn clean package) to get .war extension   to tomcat container default path /usr/local/tomcat/webapps/root.war
 
+<img width="863" height="414" alt="image" src="https://github.com/user-attachments/assets/67416f0c-a9f3-4cd3-bc2e-1c91d9a11290" />
 
 
 
   259  docker build -t javaapp:withpassword .
 
+<img width="1612" height="403" alt="image" src="https://github.com/user-attachments/assets/a48a0a48-e067-479b-bbdf-8cb2d63308d8" />
 
 
   260  docker run -itd --name javacontainerpasswd -p 2222:8080 javaapp:withpassword
 
 
+<img width="1576" height="870" alt="image" src="https://github.com/user-attachments/assets/078c10e1-1701-4371-befe-188a78d5b04a" />
 
 
 
